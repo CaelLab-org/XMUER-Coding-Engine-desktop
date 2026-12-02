@@ -82,7 +82,7 @@ const createSplashWindow = ({version} = {}) => {
         skipTaskbar: true,
         alwaysOnTop: true,
         show: false,
-        backgroundColor: '#08122a',
+        backgroundColor: '#0f1420',
         webPreferences: {
             contextIsolation: true,
             nodeIntegration: false,
